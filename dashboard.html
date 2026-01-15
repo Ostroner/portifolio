@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <h1>Blog Dashboard</h1>
+        
+        <!-- Add New Post Form -->
+        <div class="dashboard-section">
+            <h2>Add New Post</h2>
+            <form id="addPostForm">
+                <div class="form-group">
+                    <label for="postTitle">Title</label>
+                    <input type="text" id="postTitle" required>
+                </div>
+                <div class="form-group">
+                    <label for="postDate">Date</label>
+                    <input type="date" id="postDate" required>
+                </div>
+                <div class="form-group">
+                    <label for="postContent">Content</label>
+                    <textarea id="postContent" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Add Post</button>
+            </form>
+        </div>
+        
+        <!-- Edit Post Section -->
+        <div class="dashboard-section" id="editSection" style="display: none;">
+            <h2>Edit Post</h2>
+            <form id="editPostForm">
+                <input type="hidden" id="editPostId">
+                <div class="form-group">
+                    <label for="editPostTitle">Title</label>
+                    <input type="text" id="editPostTitle" required>
+                </div>
+                <div class="form-group">
+                    <label for="editPostDate">Date</label>
+                    <input type="date" id="editPostDate" required>
+                </div>
+                <div class="form-group">
+                    <label for="editPostContent">Content</label>
+                    <textarea id="editPostContent" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Update Post</button>
+                <button type="button" id="cancelEdit" class="cancel-btn">Cancel</button>
+            </form>
+        </div>
+        
+        <!-- All Posts List -->
+        <div class="dashboard-section">
+            <h2>All Posts</h2>
+            <div class="posts-list" id="postsList">
+                <!-- Posts will be loaded here dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
